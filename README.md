@@ -4,6 +4,8 @@
 
 *One step from real.*
 
+**ICLR 2027**
+
 **Lan Feng**<sup>1</sup> &nbsp;·&nbsp; **Wuyang Li**<sup>1</sup> &nbsp;·&nbsp; **Éloi Zablocki**<sup>2</sup> &nbsp;·&nbsp; **Matthieu Cord**<sup>2,3</sup> &nbsp;·&nbsp; **Alexandre Alahi**<sup>1</sup>
 
 <sup>1</sup>EPFL &nbsp;&nbsp;·&nbsp;&nbsp; <sup>2</sup>Valeo.ai &nbsp;&nbsp;·&nbsp;&nbsp; <sup>3</sup>Sorbonne Université
@@ -152,11 +154,11 @@ choices worth knowing:
 ## Citation
 
 ```bibtex
-@article{feng2026irdm,
+@inproceedings{feng2026irdm,
   title={Representation Distribution Matching for One-Step Visual Generation},
   author={Feng, Lan and Li, Wuyang and Zablocki, {\'E}loi and Cord, Matthieu and Alahi, Alexandre},
-  journal={arXiv preprint arXiv:2607.02375},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 ```
 
